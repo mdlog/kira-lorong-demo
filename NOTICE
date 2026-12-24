@@ -1,0 +1,37 @@
+Kira Lorong
+Copyright 2026 The Kira Lorong authors
+
+Code in this repository is licensed under the Apache License, Version 2.0 (see LICENSE).
+Documentation (README.md and everything under docs/) is licensed under Creative Commons
+Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+
+Third-party material shipped with the app
+
+  public/models/reid_int8.onnx
+    The matcher. A DINOv2 ViT-S/14 backbone (Meta Platforms, Apache-2.0, weights "vit_small_patch14_dinov2.lvd142m")
+    fine-tuned by the authors on Cat Individual Images (CC BY 4.0) and on listing photos of the PetFinder.my
+    Adoption Prediction competition data. Source of the listing data: PetFinder.my. It is
+    licensed for "Competition Use and Non-Commercial & Academic Research" and is not redistributed here; the
+    host confirmed on the competition forum (thread 768581) that weights trained on it may be open-sourced, and
+    in its FAQ (thread 772118) that they may be used in real fundraising. The file is released here under
+    Apache-2.0. Training data and their licences are listed in docs/MEASUREMENTS.md.
+
+  public/lane, public/practice, public/tray
+    Demonstration photos from the "Cat Individual Images" dataset, collected by Tzu-Yuan Lin
+    (Kaggle: timost1234/cat-individuals),
+    CC BY 4.0. Each file's source is listed in public/photo-credits.json. The photos were resized and cropped.
+    They are not street photos of the lane shown in the demonstration.
+
+  public/ort (copied from node_modules at build time)
+    ONNX Runtime Web, Microsoft Corporation, MIT.
+
+  public/vendor/libheif (copied from node_modules at build time)
+    libheif-js, a WebAssembly build of libheif, LGPL-3.0. It is kept as a separate, replaceable file and is
+    loaded only to decode HEIC photos. Its licence text is public/vendor/libheif/LICENSE.
+
+  src/app/fonts
+    Big Shoulders (The Big Shoulders Project Authors), Atkinson Hyperlegible Next and Atkinson Hyperlegible Mono
+    (The Atkinson Hyperlegible Next and Mono Project Authors), all SIL Open Font License 1.1. Licence texts are
+    beside the font files.
+
+No photo, row or text of the PetFinder.my competition data is redistributed in this repository.

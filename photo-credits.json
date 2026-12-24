@@ -1,0 +1,350 @@
+{
+ "dataset": "Cat Individual Images, collected by Tzu-Yuan Lin (Kaggle: timost1234/cat-individuals)",
+ "licence": "CC BY 4.0",
+ "photos": [
+  {
+   "file": "lane/cat-oyen/e1.jpg",
+   "source": "cat_individuals_dataset/0057/0057_007.JPG",
+   "cat": "cat-oyen"
+  },
+  {
+   "file": "lane/cat-oyen/e2.jpg",
+   "source": "cat_individuals_dataset/0057/0057_017.JPG",
+   "cat": "cat-oyen"
+  },
+  {
+   "file": "lane/cat-oyen/e3.jpg",
+   "source": "cat_individuals_dataset/0057/0057_030.JPG",
+   "cat": "cat-oyen"
+  },
+  {
+   "file": "lane/cat-oyen/e4.jpg",
+   "source": "cat_individuals_dataset/0057/0057_033.JPG",
+   "cat": "cat-oyen"
+  },
+  {
+   "file": "lane/cat-oyen/e5.jpg",
+   "source": "cat_individuals_dataset/0057/0057_036.JPG",
+   "cat": "cat-oyen"
+  },
+  {
+   "file": "lane/cat-si-belang/e1.jpg",
+   "source": "cat_individuals_dataset/0010/0010_000.JPG",
+   "cat": "cat-si-belang"
+  },
+  {
+   "file": "lane/cat-si-belang/e3.jpg",
+   "source": "cat_individuals_dataset/0010/0010_012.JPG",
+   "cat": "cat-si-belang"
+  },
+  {
+   "file": "lane/cat-si-belang/e4.jpg",
+   "source": "cat_individuals_dataset/0010/0010_017.JPG",
+   "cat": "cat-si-belang"
+  },
+  {
+   "file": "tray/tray-e4-opening.jpg",
+   "source": "cat_individuals_dataset/0010/0010_017.JPG",
+   "cat": "cat-si-belang"
+  },
+  {
+   "file": "lane/cat-putih/e1.jpg",
+   "source": "cat_individuals_dataset/0029/0029_012.JPG",
+   "cat": "cat-putih"
+  },
+  {
+   "file": "lane/cat-putih/e2.jpg",
+   "source": "cat_individuals_dataset/0029/0029_023.JPG",
+   "cat": "cat-putih"
+  },
+  {
+   "file": "lane/cat-putih/e4.jpg",
+   "source": "cat_individuals_dataset/0029/0029_048.JPG",
+   "cat": "cat-putih"
+  },
+  {
+   "file": "lane/cat-putih/e5.jpg",
+   "source": "cat_individuals_dataset/0029/0029_066.JPG",
+   "cat": "cat-putih"
+  },
+  {
+   "file": "lane/cat-misai/e2.jpg",
+   "source": "cat_individuals_dataset/0216/0216_000.JPG",
+   "cat": "cat-misai"
+  },
+  {
+   "file": "lane/cat-misai/e3.jpg",
+   "source": "cat_individuals_dataset/0216/0216_003.JPG",
+   "cat": "cat-misai"
+  },
+  {
+   "file": "lane/cat-misai/e4.jpg",
+   "source": "cat_individuals_dataset/0216/0216_012.JPG",
+   "cat": "cat-misai"
+  },
+  {
+   "file": "tray/tray-postop-01.jpg",
+   "source": "cat_individuals_dataset/0216/0216_019.JPG",
+   "cat": "cat-misai"
+  },
+  {
+   "file": "lane/cat-comot/e1.jpg",
+   "source": "cat_individuals_dataset/0183/0183_000.JPG",
+   "cat": "cat-comot"
+  },
+  {
+   "file": "lane/cat-comot/e2.jpg",
+   "source": "cat_individuals_dataset/0183/0183_004.JPG",
+   "cat": "cat-comot"
+  },
+  {
+   "file": "lane/cat-comot/e5.jpg",
+   "source": "cat_individuals_dataset/0183/0183_012.JPG",
+   "cat": "cat-comot"
+  },
+  {
+   "file": "lane/cat-tompok/e2.jpg",
+   "source": "cat_individuals_dataset/0347/0347_000.jpg",
+   "cat": "cat-tompok"
+  },
+  {
+   "file": "lane/cat-tompok/e3.jpg",
+   "source": "cat_individuals_dataset/0347/0347_005.jpg",
+   "cat": "cat-tompok"
+  },
+  {
+   "file": "lane/cat-abu/e1.jpg",
+   "source": "cat_individuals_dataset/0156/0156_008.JPG",
+   "cat": "cat-abu"
+  },
+  {
+   "file": "lane/cat-abu/e3.jpg",
+   "source": "cat_individuals_dataset/0156/0156_056.JPG",
+   "cat": "cat-abu"
+  },
+  {
+   "file": "lane/cat-abu/e4.jpg",
+   "source": "cat_individuals_dataset/0156/0156_076.JPG",
+   "cat": "cat-abu"
+  },
+  {
+   "file": "lane/cat-cik-mek/e1.jpg",
+   "source": "cat_individuals_dataset/0177/0177_000.JPG",
+   "cat": "cat-cik-mek"
+  },
+  {
+   "file": "lane/cat-cik-mek/e4.jpg",
+   "source": "cat_individuals_dataset/0177/0177_012.JPG",
+   "cat": "cat-cik-mek"
+  },
+  {
+   "file": "lane/cat-kelabu/e1.jpg",
+   "source": "cat_individuals_dataset/0148/0148_019.JPG",
+   "cat": "cat-kelabu"
+  },
+  {
+   "file": "lane/cat-kelabu/e5.jpg",
+   "source": "cat_individuals_dataset/0148/0148_029.JPG",
+   "cat": "cat-kelabu"
+  },
+  {
+   "file": "lane/cat-ekor/e2.jpg",
+   "source": "cat_individuals_dataset/0199/0199_015.JPG",
+   "cat": "cat-ekor"
+  },
+  {
+   "file": "lane/cat-ekor/e4.jpg",
+   "source": "cat_individuals_dataset/0199/0199_018.JPG",
+   "cat": "cat-ekor"
+  },
+  {
+   "file": "lane/cat-perak/e2.jpg",
+   "source": "cat_individuals_dataset/0268/0268_007.jpg",
+   "cat": "cat-perak"
+  },
+  {
+   "file": "lane/cat-capuk/e3.jpg",
+   "source": "cat_individuals_dataset/0279/0279_012.jpg",
+   "cat": "cat-capuk"
+  },
+  {
+   "file": "lane/cat-capuk/e4.jpg",
+   "source": "cat_individuals_dataset/0279/0279_029.jpg",
+   "cat": "cat-capuk"
+  },
+  {
+   "file": "lane/cat-si-hitam/e3.jpg",
+   "source": "cat_individuals_dataset/0354/0354_005.jpg",
+   "cat": "cat-si-hitam"
+  },
+  {
+   "file": "lane/cat-garang/e1.jpg",
+   "source": "cat_individuals_dataset/0402/0402_013.JPG",
+   "cat": "cat-garang"
+  },
+  {
+   "file": "lane/cat-bunga/e4.jpg",
+   "source": "cat_individuals_dataset/0352/0352_002.jpg",
+   "cat": "cat-bunga"
+  },
+  {
+   "file": "lane/cat-bunga/e5.jpg",
+   "source": "cat_individuals_dataset/0352/0352_007.jpg",
+   "cat": "cat-bunga"
+  },
+  {
+   "file": "lane/cat-jingga/e4.jpg",
+   "source": "cat_individuals_dataset/0353/0353_001.jpg",
+   "cat": "cat-jingga"
+  },
+  {
+   "file": "lane/cat-jingga/e5.jpg",
+   "source": "cat_individuals_dataset/0353/0353_005.jpg",
+   "cat": "cat-jingga"
+  },
+  {
+   "file": "lane/cat-bintik/e5.jpg",
+   "source": "cat_individuals_dataset/0420/0420_006.jpg",
+   "cat": "cat-bintik"
+  },
+  {
+   "file": "lane/cat-bulat/e5.jpg",
+   "source": "cat_individuals_dataset/0417/0417_018.jpg",
+   "cat": "cat-bulat"
+  },
+  {
+   "file": "tray/tray-stranger-01.jpg",
+   "source": "cat_individuals_dataset/0396/0396_005.jpg",
+   "cat": "stranger"
+  },
+  {
+   "file": "practice/0015/p1.jpg",
+   "source": "cat_individuals_dataset/0015/0015_014.JPG",
+   "cat": "Kunyit"
+  },
+  {
+   "file": "practice/0015/p2.jpg",
+   "source": "cat_individuals_dataset/0015/0015_043.JPG",
+   "cat": "Kunyit"
+  },
+  {
+   "file": "practice/0017/p1.jpg",
+   "source": "cat_individuals_dataset/0017/0017_003.JPG",
+   "cat": "Labu"
+  },
+  {
+   "file": "practice/0017/p2.jpg",
+   "source": "cat_individuals_dataset/0017/0017_038.JPG",
+   "cat": "Labu"
+  },
+  {
+   "file": "practice/0122/p1.jpg",
+   "source": "cat_individuals_dataset/0122/0122_003.JPG",
+   "cat": "Gebu"
+  },
+  {
+   "file": "practice/0122/p2.jpg",
+   "source": "cat_individuals_dataset/0122/0122_014.JPG",
+   "cat": "Gebu"
+  },
+  {
+   "file": "practice/0138/p1.jpg",
+   "source": "cat_individuals_dataset/0138/0138_007.JPG",
+   "cat": "Lorek"
+  },
+  {
+   "file": "practice/0138/p2.jpg",
+   "source": "cat_individuals_dataset/0138/0138_012.JPG",
+   "cat": "Lorek"
+  },
+  {
+   "file": "practice/0150/p1.jpg",
+   "source": "cat_individuals_dataset/0150/0150_017.JPG",
+   "cat": "Kapas"
+  },
+  {
+   "file": "practice/0150/p2.jpg",
+   "source": "cat_individuals_dataset/0150/0150_035.JPG",
+   "cat": "Kapas"
+  },
+  {
+   "file": "practice/0162/p1.jpg",
+   "source": "cat_individuals_dataset/0162/0162_010.JPG",
+   "cat": "Tiga"
+  },
+  {
+   "file": "practice/0162/p2.jpg",
+   "source": "cat_individuals_dataset/0162/0162_022.JPG",
+   "cat": "Tiga"
+  },
+  {
+   "file": "practice/0204/p1.jpg",
+   "source": "cat_individuals_dataset/0204/0204_009.JPG",
+   "cat": "Awan"
+  },
+  {
+   "file": "practice/0204/p2.jpg",
+   "source": "cat_individuals_dataset/0204/0204_010.JPG",
+   "cat": "Awan"
+  },
+  {
+   "file": "practice/0206/p1.jpg",
+   "source": "cat_individuals_dataset/0206/0206_007.JPG",
+   "cat": "Madu"
+  },
+  {
+   "file": "practice/0206/p2.jpg",
+   "source": "cat_individuals_dataset/0206/0206_009.JPG",
+   "cat": "Madu"
+  },
+  {
+   "file": "practice/0342/p1.jpg",
+   "source": "cat_individuals_dataset/0342/0342_004.jpg",
+   "cat": "Biru"
+  },
+  {
+   "file": "practice/0342/p2.jpg",
+   "source": "cat_individuals_dataset/0342/0342_006.jpg",
+   "cat": "Biru"
+  },
+  {
+   "file": "practice/pairs/0224-1.jpg",
+   "source": "cat_individuals_dataset/0224/0224_000.jpg",
+   "cat": "pair 0224"
+  },
+  {
+   "file": "practice/pairs/0224-2.jpg",
+   "source": "cat_individuals_dataset/0224/0224_002.jpg",
+   "cat": "pair 0224"
+  },
+  {
+   "file": "practice/pairs/0291-1.jpg",
+   "source": "cat_individuals_dataset/0291/0291_002.jpg",
+   "cat": "pair 0291"
+  },
+  {
+   "file": "practice/pairs/0291-2.jpg",
+   "source": "cat_individuals_dataset/0291/0291_004.jpg",
+   "cat": "pair 0291"
+  },
+  {
+   "file": "practice/pairs/0321-1.jpg",
+   "source": "cat_individuals_dataset/0321/0321_002.JPG",
+   "cat": "pair 0321"
+  },
+  {
+   "file": "practice/pairs/0321-2.jpg",
+   "source": "cat_individuals_dataset/0321/0321_009.JPG",
+   "cat": "pair 0321"
+  }
+ ],
+ "other_photos": [
+  {
+   "file": "tray/tray-notcat-01.jpg",
+   "what": "a parked motorcycle, used to show a photo with no cat in it being refused",
+   "source": "COCO 2017, train image 000000023821 (held out from fitting the cat gate)",
+   "original": "http://farm9.staticflickr.com/8302/7979951154_cbc690bde6_z.jpg",
+   "licence": "CC BY 2.0 (COCO licence class \"Attribution License\")"
+  }
+ ]
+}

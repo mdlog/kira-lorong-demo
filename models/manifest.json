@@ -1,0 +1,18 @@
+{
+  "model": {
+    "file": "models/reid_int8.onnx",
+    "bytes": 23216490,
+    "sha256": "7da7880446532310a32b872e7866c45bc49eafdf5744a049034de4a090a0df61"
+  },
+  "runtime": {
+    "file": "ort/ort-wasm-simd-threaded.wasm",
+    "bytes": 14848852
+  },
+  "heic": {
+    "file": "vendor/libheif/libheif-bundle.mjs",
+    "bytes": 2035181
+  },
+  "inputSize": 224,
+  "embedDim": 256,
+  "catThreshold": 0.5
+}
